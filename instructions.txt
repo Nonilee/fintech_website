@@ -1,0 +1,32 @@
+First initialize git into a folder
+    > git init
+
+Create a remote
+    > git remote add <name the remote e.g transaction> https://github.com/Nonilee/fintech_website.git
+
+Then pull your team mates work
+    > git pull transaction
+
+Let others know you're making changes so that the work won't have conflicts
+
+Then add all your changes
+    > git add .
+    > git commit -m "Add a commit message"
+
+Push your changes
+    > git push
+    or
+    > git push <add the name of the remote>
+    or
+    > git push <add the name of the remote> <add the name of the branch>
+
+
+
+
+For new projects
+    > git init
+    > git add .
+    > git commit -m "First commit"
+    > git branch -M main
+    > git remote add transaction https://github.com/Nonilee/fintech_website.git
+    > git push -u transaction
